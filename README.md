@@ -1,10 +1,8 @@
 <div align="center">
 
-# Yazid TAHIRI ALAOUI
+<img src="assets/neofetch-hero.svg" alt="Yazid Tahiri Alaoui — Neofetch Terminal Banner" width="100%" />
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=AI+%26+Data+Engineer;Systems+%26+Compiler+Builder;Neural+Network+Researcher;Full-Stack+Developer)](https://git.io/typing-svg)
-
-**Building at the intersection of Mathematical Rigor, Systems Engineering, and Scalable AI**
+<br /><br />
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/yazid-tahiri-alaoui)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:yazidalaoui12345@gmail.com)
@@ -135,7 +133,7 @@
 
 ---
 
-## GitHub Analytics
+## GitHub Analytics & 3D Skyline
 
 <p align="center">
   <img src="https://github-readme-stats-eight-theta.vercel.app/api?username=SatushiNakamot0&show_icons=true&theme=github_dark&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9&icon_color=58a6ff&hide_border=true&include_all_commits=true&count_private=true&cache_seconds=1800" alt="GitHub Stats" width="49%" />
@@ -145,6 +143,10 @@
 <p align="center">
   <img src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=SatushiNakamot0&layout=compact&theme=github_dark&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9&hide_border=true&hide=tex&langs_count=8&cache_seconds=1800" alt="Top Languages" width="49%" />
   <img src="profile-summary-card-output/github_dark/4-productive-time.svg" alt="Productive Time" width="49%" />
+</p>
+
+<p align="center">
+  <img src="profile-3d-contrib/profile-night-rainbow.svg" alt="3D Contribution Skyline" width="100%" />
 </p>
 
 <p align="center">
