@@ -1,8 +1,10 @@
 <div align="center">
 
-<img src="assets/neofetch-hero.svg" alt="Yazid Tahiri Alaoui — Neofetch Terminal Banner" width="100%" />
+# Yazid TAHIRI ALAOUI
 
-<br /><br />
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=AI+%26+Data+Engineer;Systems+%26+Compiler+Builder;Neural+Network+Researcher;Full-Stack+Developer)](https://git.io/typing-svg)
+
+**Building at the intersection of Mathematical Rigor, Systems Engineering, and Scalable AI**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/yazid-tahiri-alaoui)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:yazidalaoui12345@gmail.com)
